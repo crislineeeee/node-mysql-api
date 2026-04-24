@@ -12,8 +12,8 @@
         "host": "smtp.ethereal.email",
         "port": 587,
         "auth": {
-            "user": "info@my-node-api.com",
-            "pass": "ABCD0987654321"
+            "user": "alexandria.smith@ethereal.email",
+            "pass": "QCzRHvMDRQjqpPXMcS"
         }
     }
 }
